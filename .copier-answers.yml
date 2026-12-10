@@ -1,6 +1,6 @@
 # Changes here will be overwritten by Copier. NEVER EDIT MANUALLY.
 
-_commit: 4dae615
+_commit: e745a19
 _src_path: https://github.com/vivienm/copier-skills
 copyright_holder: Vivien Maisonneuve
 copyright_year: 2026
@@ -10,4 +10,5 @@ github_user: vivienm
 license: MIT
 project_description: Personal skills for agentic workflows.
 project_name: Skills
+project_slug: skills
 user_name: Vivien Maisonneuve
