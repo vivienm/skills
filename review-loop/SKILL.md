@@ -13,9 +13,9 @@ subagents are unavailable, report that the independent review is blocked.
 
 ## Set the target
 
-State the scope and pass limit, **five** by default. Count every reviewer
-launch. Finish any requested implementation and run relevant checks before the
-first pass. Stop if the review target is empty or inaccessible.
+State the scope and pass limit, **20** by default. Count every reviewer launch.
+Finish any requested implementation and run relevant checks before the first
+pass. Stop if the review target is empty or inaccessible.
 
 For a patch review, pin the comparison base for the whole loop. Use the initial
 `HEAD` when reviewing only uncommitted Git changes. Review all in-scope changes
